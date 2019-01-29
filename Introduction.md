@@ -5,7 +5,7 @@ Get the source code here  - https://github.com/KaniyamFoundation/tts-web
 This is made with Ubuntu/Linux, Python, Django, Celery, MySQL etc.
 
 
-## # Introduction
+## Introduction
 
 This online software can convert your Tamil text files to audio files in MP3 format. (TTS = Text To Speech)
 
@@ -22,82 +22,83 @@ This online software can convert your Tamil text files to audio files in MP3 for
 
 ## Frequently Asked Questions
 
-**What types of files can be uploaded?**
+### **What types of files can be uploaded?**
 Only Tamil Unicode text files are supported. File can be upto 100 MB.
 
-**Why do I have to register? Can I upload files without registering?**
+### **Why do I have to register? Can I upload files without registering?**
 The TTS conversion is slow process. It may take few hours to complete. Waiting with browser tab open for few hours is not possible. To notify the user, after the file conversion, sending email is one simple way. Thats why we ask for registering. Tell us if there are even better ways.
 
-**Shall I upload my private files?**
+### **Shall I upload my private files?**
 If you have more private, secret files, dont upload here. Dont upload to any of the online applications.
 Anyhow, this is Free/Open Source Software. you can install this in your home ubuntu/linux computer. 
 
 You can upload here general files, which are not too private to you. We have made essential settings so that you only can access your files. No other can access your files. (Except admins and server providers).
 
-**How long the MP3 files will be there on the server?**
+### **How long the MP3 files will be there on the server?**
 For now, we keep them for 3 days as testing. After three days, they will be deleted automatically.
 
-**Why there is only male voice? Why cant we have female voice?**
+### **Why there is only male voice? Why cant we have female voice?**
 Female voice is in testing. Will add soon.
 
-**Why there is only Tamil TTS? We need for other languages too.**
+### **Why there is only Tamil TTS? We need for other languages too.**
 Other languages TTS are in our action items. We are yet to find suitable TTS and how to use them. If you know about them, let us know.
 
-**Is this software a safer one?**
+### **Is this software a safer one?**
 Not 100%. As this is Free/Open source software, you can check its code at https://github.com/KaniyamFoundation/tts-web There are many security related things to do like adding SSL. Encrypting the files and hard disks etc. We will do them soon.
 
-**How to install this on Windows?**
+### **How to install this on Windows?**
 No. Not possible.
 
-**Why?**
+### **Why?**
 When you have only two wheeler vehicle, we hope, you wont try to fit a car seat on it and ride.
 
 ## Contributors 
 
 This is done with the awesome contributions of many.
 
-
+### IndicTTS
 **IndicTTS** (https://www.iitm.ac.in/donlab/tts/index.php) is a project driven by IIT Madras. SSN College of Engineering and IIT Madras jointly developed TTS for Tamil and released as Free/Open Source Software. Research works for other languages are going on.
 
 
 **Contributors**
 
-Hema - hema@cse.iitm.ac.in
-Anju - anjuthomas95@gmail.com
-Nagarajan - nagarajant@ssn.edu.in
+* Hema - hema@cse.iitm.ac.in
+* Anju - anjuthomas95@gmail.com
+* Nagarajan - nagarajant@ssn.edu.in
 
-The following friends, made the tamil tts installation simple as running a shell script.
+### The following friends, made the tamil tts installation simple as running a shell script.
 
-Mohan - mohan43u@gmail.com
-Padmakumar  - padmakumar.rajan@gmail.com
-Shrinivasan - tshrinivasan@gmail.com
+* Mohan - mohan43u@gmail.com
+* Padmakumar  - padmakumar.rajan@gmail.com
+* Shrinivasan - tshrinivasan@gmail.com
 
 Script is here - http://github.com/tshrinivasan/tamil-tts-install
 
-Testing and improvements are done by
+### Testing and improvements are done by
 
 Khaleel Jageer - jskcse4@gmail.com
 
-Djaango web application written and maintained by 
+### Djaango web application written and maintained by 
 
 Balaji - fossbalaji@gmail.com
 
 
-## The Server is donated by 
+### The Server is donated by 
 
 E2E Networks, www.e2enetworks.com
 
-All the plans, ideas, requirements, action items are provided by
+### All the plans, ideas, requirements, action items are provided by
 
 Indian Linux Users Group, Chennai http://ilugc.in
 Free Software Foundation, TamilNadu http://fsftn.org
 
-Organized by - Kaniyam Foundation - http://kaniyam.com/foundation
+### Organized by 
+Kaniyam Foundation - http://kaniyam.com/foundation
 
 **Contact**
 kaniyamfoundation@gmail.com
 
-**The below updates will be provided soon.**
+### **The below updates will be provided soon.**
 
 1. Female Voice
 2. Better TTS
@@ -107,9 +108,9 @@ kaniyamfoundation@gmail.com
 
 ## How to report issues?
 
-Create an account in Github.com 
-Create an issue here https://github.com/KaniyamFoundation/tts-web/issues 
-Write all the errors, issues, new ideas etc
+* Create an account in Github.com 
+* Create an issue here https://github.com/KaniyamFoundation/tts-web/issues 
+* Write all the errors, issues, new ideas etc
 
 ## You can Contribute
 
