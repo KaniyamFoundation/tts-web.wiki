@@ -120,12 +120,15 @@ kaniyamfoundation@gmail.com
 4. Donate us. Kaniyam Foundation is working on building such open source software and open digital resources. Your donations will help us do to more.
 
 
-## Bank Details
+## Bank account details
+```
 Kaniyam Foundation
 Account Number : 606 1010 100 502 79
 Union Bank Of India
 West Tambaram, Chennai
-IFSC – UBIN0560618
+IFSC - UBIN0560618
+```
 
-Send a mail to kaniyamfoundation@gmail.com on the transaction details.
+
+* Send your name, donation details to kaniyamfoundation@gmail.com 
 
